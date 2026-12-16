@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@theme {
+  --color-navy: #081e32;
+}
+body {
+  background: #f2f6f8;
+  color: var(--color-navy);
+  font-family: Arial, sans-serif;
+}
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-6xl px-5 sm:px-9;
+  }
+  .label {
+    @apply font-mono text-xs tracking-widest uppercase font-semibold;
+  }
+  .panel {
+    @apply rounded-2xl border border-slate-200 bg-white p-6;
+  }
+}
+.blueprint {
+  background:
+    linear-gradient(#63fff011 1px, transparent 1px),
+    linear-gradient(90deg, #63fff011 1px, transparent 1px),
+    radial-gradient(ellipse, #165163, transparent 72%);
+  background-size:
+    32px 32px,
+    32px 32px,
+    100% 100%;
+}
