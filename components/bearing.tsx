@@ -1,10 +1,6 @@
 export function Bearing() {
   return (
-    <figure className="blueprint relative rounded-2xl border border-teal-200/20 p-5 text-teal-200">
-      <figcaption className="label flex justify-between">
-        <span>Demo part / 01</span>
-        <span>6205-2RS</span>
-      </figcaption>
+    <figure className="w-20 shrink-0 text-slate-500">
       <svg
         viewBox="0 0 420 310"
         aria-label="Illustrative ball bearing cross section"
@@ -56,10 +52,6 @@ export function Bearing() {
           <circle cx="70" cy="-71" r="4" fill="orange" />
         </g>
       </svg>
-      <div className="flex items-center justify-between text-sm">
-        <strong className="text-white">Ball bearing</strong>
-        <span className="text-amber-300">2 local leads</span>
-      </div>
     </figure>
   );
 }

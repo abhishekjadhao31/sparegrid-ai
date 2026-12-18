@@ -33,7 +33,7 @@ export function Finder() {
         {matches.length} local leads {query && "for " + query}
       </h2>
       {!matches.length && (
-        <p>Clear the field and search again to see all demo leads.</p>
+        <p>Clear the field and search again to see all sample leads.</p>
       )}
       {matches.map((l) => (
         <article
