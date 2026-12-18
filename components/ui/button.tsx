@@ -3,11 +3,11 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 import type { ComponentProps } from "react";
 const variants = cva(
-  "inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition cursor-pointer disabled:opacity-50",
+  "inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition cursor-pointer disabled:opacity-50",
   {
     variants: {
       variant: {
-        default: "bg-teal-300 text-navy hover:bg-teal-200",
+        default: "bg-teal-700 text-white hover:bg-teal-800",
         outline: "border border-current/30 hover:bg-current/5",
       },
     },
